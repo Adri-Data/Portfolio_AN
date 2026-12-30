@@ -1,5 +1,8 @@
 export const TECH_LINKS: Record<string, string> = {
     // Gen AI & NLP
+    'AI Agents': 'https://cloud.google.com/discover/what-is-a-multi-agent-system',
+    'MCP': 'https://modelcontextprotocol.io/',
+    'LLM Evaluation': 'https://docs.ragas.io/',
     'LangChain': 'https://www.langchain.com/',
     'LangSmith': 'https://www.langchain.com/langsmith',
     'RAG': 'https://docs.langchain.com/oss/python/langchain/rag',
@@ -20,6 +23,9 @@ export const TECH_LINKS: Record<string, string> = {
 
     // Programming & Theory
     'Python': 'https://www.python.org/',
+    'TypeScript': 'https://www.typescriptlang.org/',
+    'FastAPI': 'https://fastapi.tiangolo.com/',
+    'Next.js': 'https://nextjs.org/',
     'Rust': 'https://www.rust-lang.org/',
     'SQL': 'https://en.wikipedia.org/wiki/SQL',
     'Java': 'https://www.java.com/',
@@ -47,8 +53,12 @@ export const TECH_LINKS: Record<string, string> = {
     'Pinecone': 'https://www.pinecone.io/',
     'FAISS': 'https://faiss.ai/',
     'Elasticsearch': 'https://www.elastic.co/elasticsearch/',
+    'SQLite WAL': 'https://www.sqlite.org/wal.html',
 
     // Engineering & Lifecycle
+    'System Architecture': 'https://en.wikipedia.org/wiki/Systems_design',
+    'Data Pipelines': 'https://en.wikipedia.org/wiki/Pipeline_(computing)',
+    '0-to-1 Delivery': 'https://www.coherentsolutions.com/insights/proof-of-concept-prototype-and-mvp-product-validation-stages-explained',
     'SDLC': 'https://en.wikipedia.org/wiki/Systems_development_life_cycle',
     'POC to MVP': 'https://www.coherentsolutions.com/insights/proof-of-concept-prototype-and-mvp-product-validation-stages-explained',
     'Security Protocols': 'https://en.wikipedia.org/wiki/Network_security_policy',

@@ -21,7 +21,7 @@ export const COLORS = {
 export const TRANSLATIONS: Record<Language, Translation> = {
   en: {
     hero_title: "Adrián Navarro",
-    hero_subtitle: "Building Scalable AI Systems for Complex Data & Automation",
+    hero_subtitle: "Forward Deployed Engineer (FDE) · Production LLM Agents, RAG, Evals & MCP",
     hero_cta: "View My Projects",
     about_title: "About Me",
     experience_title: "Professional Path & Education",
@@ -32,8 +32,8 @@ export const TRANSLATIONS: Record<Language, Translation> = {
     alert_success: "Please fill in all the fields before sending.",
     cv_label: "Download CV",
     context_quote: "Always strive to be the dumbest person in the room.",
-    about_desc_1: "As an Analyst AI Engineer at Minsait, I lead the architecture of production-grade Generative AI systems, from strategic planning to scalable deployment.",
-    about_desc_2: "My research on LLM Summarization was presented at the KDD24 Congress, leveraging my background as a Mathematical Engineer specializing in AI.",
+    about_desc_1: "As a Forward Deployed Engineer (FDE) at Minsait and former Founding Engineer at IngenIA, I embed directly with enterprise clients to take ambiguous AI initiatives from 0-to-1—shipping production LLM/agent workflows, RAG pipelines, MCP integrations, and backend APIs.",
+    about_desc_2: "Graduated #1 in my class (BSc Mathematical Engineering in Data Science, UPF) and presented my thesis at ACM KDD 2024. Certified in Google Cloud (Professional Data Engineer & Gemini Enterprise Agent Development / Deployment).",
     impact_title: "Impact & Results",
     repo_btn: "Open Repository",
     case_btn: "Case Study",
@@ -54,33 +54,33 @@ export const TRANSLATIONS: Record<Language, Translation> = {
     faq_a2: "As presented in our KDD24 research, we leverage large-scale datasets and human-aligned metrics to ensure fidelity and hallucination reduction in multi-turn summarization.",
     faq_q3: "Is GCP or AWS better for AI?",
     faq_a3: "Both have strengths. GCP Vertex AI excels in developer experience, while AWS offers deep SageMaker integration. I am certified in both ecosystems.",
-    faq_q4: "The future of AI Engineering?",
-    faq_a4: "Moving from simple prompts to Autonomous Multi-Agentic Systems. This is where I focus my work at Minsait.",
+    faq_q4: "What does a Forward Deployed Engineer (FDE) do in AI?",
+    faq_a4: "An FDE embeds directly with clients to bridge ambiguity and production: scoping workflows, building LLM agents, RAG, MCP integrations, backend APIs, and eval harnesses that automate repetitive work and deliver measurable business impact.",
     about_cards: [
       {
         title: 'Mathematical Engineer & KDD24 Research',
-        subtitle: 'LLM Multi-Turn Summarization',
+        subtitle: '#1 in Class · LLM Summarization',
         image: 'about_cards/KDD_photo.webp',
         color: COLORS.blue,
         icon: <Zap size={24} />
       },
       {
-        title: 'Fine-Tuner of RL using GRPO',
-        subtitle: 'LLMs Specialist',
+        title: 'Fine-Tuner & Eval Engineer',
+        subtitle: 'GRPO, DeepSeek, Llama & Ragas',
         image: 'about_cards/Photo_GRPO.webp',
         color: COLORS.green,
         icon: <BrainCircuit size={24} />
       },
       {
-        title: 'Full-Stack Developer',
-        subtitle: 'Scalable AI Architectures',
+        title: 'Forward Deployed Engineer',
+        subtitle: '0-to-1 Client AI Deployments & Founding Engineer',
         image: 'about_cards/Photo_fullstack.webp',
         color: COLORS.yellow,
         icon: <Zap size={24} />
       },
       {
-        title: 'Cloud Architect',
-        subtitle: 'GCP Certified Systems, Azure and AWS experience',
+        title: 'Multi-Cloud AI Architect',
+        subtitle: 'GCP Data Engineer · Gemini Enterprise · AWS & Azure',
         image: 'about_cards/Photo_google.webp',
         color: COLORS.red,
         icon: <Cloud size={24} />
@@ -89,10 +89,10 @@ export const TRANSLATIONS: Record<Language, Translation> = {
     projects: [
       {
         id: 'rag-enterprise',
-        title: 'Enterprise RAG Systems',
-        description: 'Developed and architected scalable Retrieval-Augmented Generation (RAG) pipelines for diverse enterprise clients, focusing on embedding optimization and high-performance retrieval.',
-        metrics: ['🚀 80% reduction in processing latency', '🎯 Faithfulness scores > 0.9 via Ragas', '🤖 Multi-agent workflow integration'],
-        tech: ['LANGCHAIN', 'AI GUARDRAILS', 'REFACTORING', 'AZURE', 'PYTHON'],
+        title: 'Enterprise RAG & Multi-Agent Workflows',
+        description: 'Embedded with enterprise clients to architect production RAG pipelines, multi-agent workflows, MCP/tool integrations, and backend APIs across frontier (OpenAI, Anthropic, Gemini) and open-source models (DeepSeek, Llama)—automating repetitive tasks like report drafting.',
+        metrics: ['🚀 80% reduction in processing latency', '🎯 Faithfulness > 0.9 & QA cut from 2 days to 30 min', '🤖 Production multi-agent & MCP tool integrations'],
+        tech: ['AI AGENTS', 'MCP', 'LANGCHAIN', 'RAGAS', 'PYTHON'],
         image: 'projects/Photo_Chat.webp'
       },
       {
@@ -100,7 +100,7 @@ export const TRANSLATIONS: Record<Language, Translation> = {
         title: 'GRPO Reasoning Model Fine-Tuning',
         description: 'Fine-tuned a reasoning model (GRPO) specifically for complex integral resolution and mathematical reasoning tasks.',
         metrics: ['📈 94% accuracy improvement', '🧠 Reduced hallucination rate by 45%', '⚡ Optimized for low-resource inference'],
-        tech: ['Reforced learning', 'HuggingFace', 'Collab GPUs', 'DeepSeek'],
+        tech: ['Reinforcement Learning', 'HuggingFace', 'Collab GPUs', 'DeepSeek'],
         image: 'projects/GRPO_photo.webp',
         repo: 'http://github.com/Adri-Data/FineTuning_GRPO',
         demo: 'https://ollama.com/ImFineThanks/Integrator-1-R1-ZERO-3B'
@@ -121,38 +121,47 @@ export const TRANSLATIONS: Record<Language, Translation> = {
       },
       {
         id: 'mlops-platform',
-        title: 'Cloud AI Platform Architecture',
-        description: 'Architected scalable AI pipelines on Azure and AWS using Infrastructure as Code (AWS CDK) and CI/CD via GitHub Actions.',
+        title: 'Multi-Cloud AI Platform Architecture',
+        description: 'Architected scalable AI pipelines on AWS, Azure, and GCP using Infrastructure as Code (AWS CDK), Docker, Kubernetes, and CI/CD via GitHub Actions.',
         metrics: [
           '🛠️ 99.9% pipeline reliability',
-          '🔄 Automated model retraining',
-          '🌐 Zero-downtime deployments'
+          '🔄 Automated evals & CI/CD deployments',
+          '🌐 Zero-downtime multi-cloud delivery'
         ],
-        tech: ['AWS CDK', 'REFACTORING', 'GITHUB ACTIONS', 'LATENCY REDUCTION', 'GitHub Actions'],
+        tech: ['AWS CDK', 'DOCKER', 'KUBERNETES', 'GITHUB ACTIONS', 'FASTAPI'],
         image: 'projects/cloud_photo.webp'
       }
     ],
     experiences: [
       {
         company: 'Minsait (Indra Group)',
-        role: 'AI Engineer & NLP Specialist',
+        role: 'Forward Deployed Engineer (FDE)',
         period: 'June 2024 – Present',
         points: [
-          'Leading AI initiatives from strategic planning and POC design to MVP development.',
-          'Owner of critical decisions regarding vector database selection (Elasticsearch, Pinecone) and embedding optimization.',
-          'Refactored and parallelized complex AI pipelines, achieving 80% reduction in processing latency.',
-          'Established rigorous benchmarking using Ragas to measure faithfulness and precision.'
+          'Progression: AI Engineer | NLP (2024–2025) → Advanced AI Engineer (2025–2026) → Forward Deployed Engineer (2026–Present).',
+          'Embedded directly with Public & Private sector clients to scope ambiguous AI initiatives and deliver 3+ production deployments from 0-to-1—automating repetitive workflows such as end-to-end report drafting.',
+          'Architected production LLM agent workflows, RAG pipelines (+1K docs, 90% accuracy), MCP/tool integrations, and backend APIs across OpenAI, Anthropic, Gemini, DeepSeek, and Llama with AI Guardrails.',
+          'Refactored and parallelized AI orchestration pipelines (80% latency reduction) and standardized Ragas/LangSmith evals, cutting QA cycles from 2 days to 30 minutes across AWS (CDK), Azure, and GCP.'
         ],
         logo: 'logos/minsait.webp'
       },
       {
+        company: 'IngenIA (Pre-launch Venture)',
+        role: 'Founding Engineer & Co-Founder',
+        period: 'June 2025 – Nov 2026',
+        points: [
+          'Built a 0-to-1 full-stack industrial AI platform (Next.js, TypeScript, React, Python, SQLite) for natural-language process modeling, discrete-event simulation (throughput, queues, WIP), and automated technical reporting (simulacion.ingenia.page).',
+          'Engineered a compliant, local-first data ingestion & account-intelligence pipeline (10k+ Spanish industrial/logistics companies) with an async SQLite-WAL crawler, evidence-backed entity reconciliation, HITL approval gates, Baserow CRM sync, and Docker Compose automation.'
+        ],
+        logo: 'logos/ingenia.jpeg'
+      },
+      {
         company: 'Hiberus (Grupo Henneo)',
-        role: 'ML & AI Engineer',
+        role: 'Machine Learning & AI Engineer Intern',
         period: 'June 2023 – Sept 2023',
         points: [
-          'Developed computer vision algorithms using Python and PyTorch for pattern recognition.',
-          'Prototyped initial LLM-based workflows and optimized resources on Microsoft Azure.',
-          'Implementation of automated data labeling and validation scripts.'
+          'Developed computer vision algorithms using Python and PyTorch for image analysis and pattern recognition.',
+          'Prototyped initial LLM-based workflows and deployed AI resources on Microsoft Azure in Agile sprints.'
         ],
         logo: 'logos/hiberus.webp'
       },
@@ -161,9 +170,9 @@ export const TRANSLATIONS: Record<Language, Translation> = {
         role: 'BSc in Mathematical Engineering in Data Science',
         period: '2020 – 2024',
         points: [
-          'Academic Rank: #1 in class. Average grade: 8.26.',
+          'Academic Rank: #1 in class (GPA: 8.26/10, taught in English).',
           'Honors in Linear Algebra, Algorithm Design, Visual Analytics, and Project Management.',
-          'Advanced programming and cloud-based AI product management focus.'
+          'Final Degree Project (9.5/10): "Summarization of Large Text Volumes Using LLMs" — published & presented at ACM KDD 2024.'
         ],
         logo: 'logos/UPF.webp',
         isEducation: true
@@ -172,7 +181,7 @@ export const TRANSLATIONS: Record<Language, Translation> = {
   },
   es: {
     hero_title: "Adrián Navarro",
-    hero_subtitle: "Construyendo sistemas de IA escalables para problemas complejos",
+    hero_subtitle: "Forward Deployed Engineer (FDE) · Agentes LLM en Producción, RAG, Evals y MCP",
     hero_cta: "Ver Proyectos",
     about_title: "Sobre Mí",
     experience_title: "Trayectoria Profesional y Educación",
@@ -183,8 +192,8 @@ export const TRANSLATIONS: Record<Language, Translation> = {
     alert_success: "Por favor, rellena todos los campos antes de enviar.",
     cv_label: "Descargar CV",
     context_quote: "Esfuérzate siempre por ser la persona más ignorante de la sala.",
-    about_desc_1: "Como Ingeniero de IA en Minsait, lidero la arquitectura de sistemas de IA Generativa de producción, desde la planificación estratégica hasta el despliegue escalable.",
-    about_desc_2: "Mi investigación sobre Resumen con LLMs fue presentada en el congreso KDD24, aprovechando mi formación como Ingeniero Matemático especializado en IA.",
+    about_desc_1: "Como Forward Deployed Engineer (FDE) en Minsait y ex-Founding Engineer en IngenIA, me integro directamente con clientes para llevar iniciativas de IA de 0 a 1: agentes LLM en producción, sistemas RAG, integraciones MCP y APIs backend.",
+    about_desc_2: "Graduado n.º 1 de mi promoción en Ingeniería Matemática en Ciencia de Datos (UPF) y ponente en ACM KDD 2024. Certificado en Google Cloud (Professional Data Engineer y Gemini Enterprise Agent Development / Deployment).",
     impact_title: "Impacto y Resultados",
     repo_btn: "Ver Repositorio",
     case_btn: "Ver Proyecto",
@@ -205,33 +214,33 @@ export const TRANSLATIONS: Record<Language, Translation> = {
     faq_a2: "Como se presentó en nuestra investigación de KDD24, aprovechamos conjuntos de datos a gran escala y métricas alineadas con humanos para garantizar la fidelidad y la reducción de alucinaciones en el resumen multi-turno.",
     faq_q3: "¿Es mejor GCP o AWS para la IA?",
     faq_a3: "Ambos tienen puntos fuertes. GCP Vertex AI destaca en la experiencia del desarrollador, mientras que AWS ofrece una integración profunda con SageMaker. Estoy certificado en ambos ecosistemas.",
-    faq_q4: "¿El futuro de la Ingeniería de IA?",
-    faq_a4: "Pasar de simples prompts a Sistemas Autónomos Multi-Agente. Aquí es donde centro mi trabajo en Minsait.",
+    faq_q4: "¿Qué hace un Forward Deployed Engineer (FDE) en IA?",
+    faq_a4: "Un FDE se integra directamente con clientes para conectar la ambigüedad del negocio con producción: definiendo flujos, construyendo agentes LLM, RAG, integraciones MCP, APIs backend y evaluaciones que automatizan tareas repetitivas.",
     about_cards: [
       {
         title: 'Ingeniero Matemático e Investigador KDD24',
-        subtitle: 'Resumen Multi-turno con LLMs',
+        subtitle: '#1 de Promoción · Resumen con LLMs',
         image: 'about_cards/KDD_photo.webp',
         color: COLORS.blue,
         icon: <Zap size={24} />
       },
       {
-        title: 'Fine-Tuner of RL con GRPO',
-        subtitle: 'Especialista en LLMs',
+        title: 'Fine-Tuning y Evaluación LLM',
+        subtitle: 'GRPO, DeepSeek, Llama y Ragas',
         image: 'about_cards/Photo_GRPO.webp',
         color: COLORS.green,
         icon: <BrainCircuit size={24} />
       },
       {
-        title: 'Desarrollador Full-Stack',
-        subtitle: 'Arquitecturas de IA Escalables',
+        title: 'Forward Deployed Engineer',
+        subtitle: 'Despliegues 0-to-1 en Cliente y Ex-Founding Engineer',
         image: 'about_cards/Photo_fullstack.webp',
         color: COLORS.yellow,
         icon: <Zap size={24} />
       },
       {
-        title: 'Arquitecto Cloud',
-        subtitle: 'Sistemas Certificados GCP, experiencia en Azure y AWS',
+        title: 'Arquitecto IA Multi-Cloud',
+        subtitle: 'GCP Data Engineer · Gemini Enterprise · AWS y Azure',
         image: 'about_cards/Photo_google.webp',
         color: COLORS.red,
         icon: <Cloud size={24} />
@@ -240,10 +249,10 @@ export const TRANSLATIONS: Record<Language, Translation> = {
     projects: [
       {
         id: 'rag-enterprise',
-        title: 'Sistemas RAG Empresariales',
-        description: 'Desarrollo y arquitectura de pipelines RAG escalables para diversos clientes corporativos, optimizando embeddings y recuperación de alta performance.',
-        metrics: ['🚀 Reducción del 80% en latencia', '🎯 Puntuaciones de fidelidad > 0.9 (Ragas)', '🤖 Integración de flujos multi-agente'],
-        tech: ['LANGCHAIN', 'AI GUARDRAILS', 'REFACTORING', 'AZURE', 'PYTHON'],
+        title: 'Sistemas RAG y Agentes Empresariales',
+        description: 'Integrado con clientes corporativos para diseñar y desplegar sistemas RAG, flujos multi-agente, integraciones MCP y APIs backend con modelos frontera (OpenAI, Anthropic, Gemini) y open-source (DeepSeek, Llama), automatizando tareas repetitivas como borradores de informes.',
+        metrics: ['🚀 Reducción del 80% en latencia', '🎯 Fidelidad > 0.9 y QA de 2 días a 30 min', '🤖 Flujos multi-agente e integraciones MCP'],
+        tech: ['AI AGENTS', 'MCP', 'LANGCHAIN', 'RAGAS', 'PYTHON'],
         image: 'projects/Photo_Chat.webp'
       },
       {
@@ -251,7 +260,7 @@ export const TRANSLATIONS: Record<Language, Translation> = {
         title: 'Fine-Tuning de Modelo GRPO',
         description: 'Fine-tuning de un modelo de razonamiento (GRPO) específicamente para resolución de integrales complejas y tareas matemáticas.',
         metrics: ['📈 94% de mejora en precisión', '🧠 Reducción del 45% en alucinaciones', '⚡ Optimizado para inferencia en bajos recursos'],
-        tech: ['Reforced learning', 'HuggingFace', 'Collab GPUs', 'DeepSeek'],
+        tech: ['Reinforcement Learning', 'HuggingFace', 'Collab GPUs', 'DeepSeek'],
         image: 'projects/GRPO_photo.webp',
         repo: 'http://github.com/Adri-Data/FineTuning_GRPO',
         demo: 'https://ollama.com/ImFineThanks/Integrator-1-R1-ZERO-3B'
@@ -272,38 +281,47 @@ export const TRANSLATIONS: Record<Language, Translation> = {
       },
       {
         id: 'mlops-platform',
-        title: 'Arquitectura Cloud IA',
-        description: 'Arquitectura de pipelines de IA escalables en Azure y AWS usando Infrastructure as Code (AWS CDK) y CI/CD con GitHub Actions.',
+        title: 'Arquitectura IA Multi-Cloud',
+        description: 'Arquitectura de pipelines de IA escalables en AWS, Azure y GCP usando Infrastructure as Code (AWS CDK), Docker, Kubernetes y CI/CD con GitHub Actions.',
         metrics: [
           '🛠️ 99.9% de fiabilidad en pipelines',
-          '🔄 Reentrenamiento de modelos automatizado',
-          '🌐 Despliegues sin tiempo de inactividad'
+          '🔄 Evaluaciones y despliegues CI/CD automatizados',
+          '🌐 Entregas multi-cloud sin tiempo de inactividad'
         ],
-        tech: ['AWS CDK', 'REFACTORING', 'GITHUB ACTIONS', 'LATENCY REDUCTION', 'GitHub Actions'],
+        tech: ['AWS CDK', 'DOCKER', 'KUBERNETES', 'GITHUB ACTIONS', 'FASTAPI'],
         image: 'projects/cloud_photo.webp'
       }
     ],
     experiences: [
       {
         company: 'Minsait (Indra Group)',
-        role: 'Ingeniero de IA y Especialista en NLP',
+        role: 'Forward Deployed Engineer (FDE)',
         period: 'Junio 2024 – Actualidad',
         points: [
-          'Liderando iniciativas de IA desde planificación estratégica y diseño de POC hasta desarrollo de MVP.',
-          'Responsable de decisiones críticas sobre bases de datos vectoriales (Elasticsearch, Pinecone) y optimización de embeddings.',
-          'Refactorización y paralelización de pipelines complejos, logrando reducción del 80% en latencia.',
-          'Establecimiento de benchmarks rigurosos con Ragas para medir fidelidad y precisión.'
+          'Progresión: AI Engineer | NLP (2024–2025) → Advanced AI Engineer (2025–2026) → Forward Deployed Engineer (2026–Actualidad).',
+          'Integración directa con clientes del sector Público y Privado para llevar más de 3 iniciativas de IA de 0 a 1 en producción, automatizando tareas operativas repetitivas como la generación de borradores de informes.',
+          'Arquitectura de agentes LLM, sistemas RAG (+1K docs, 90% precisión), integraciones MCP/herramientas y APIs backend con OpenAI, Anthropic, Gemini, DeepSeek y Llama con AI Guardrails.',
+          'Refactorización y paralelización de pipelines (-80% latencia) y estandarización de evaluaciones con Ragas y LangSmith (QA de 2 días a 30 min) sobre AWS (CDK), Azure y GCP.'
         ],
         logo: 'logos/minsait.webp'
       },
       {
+        company: 'IngenIA (Venture Pre-lanzamiento)',
+        role: 'Founding Engineer & Cofundador',
+        period: 'Junio 2025 – Nov 2026',
+        points: [
+          'Desarrollo full-stack 0-to-1 (Next.js, TypeScript, React, Python, SQLite) para modelado de procesos industriales por lenguaje natural, simulación de eventos discretos e informes técnicos automáticos (simulacion.ingenia.page).',
+          'Ingeniería de un pipeline local-first de ingesta y enriquecimiento (+10.000 empresas industriales/logísticas españolas) con crawler asíncrono SQLite-WAL, reconciliación basada en evidencias, revisión humana (HITL), Baserow CRM y Docker Compose.'
+        ],
+        logo: 'logos/ingenia.jpeg'
+      },
+      {
         company: 'Hiberus (Grupo Henneo)',
-        role: 'Ingeniero de ML e IA',
+        role: 'Machine Learning & AI Engineer Intern',
         period: 'Junio 2023 – Sept 2023',
         points: [
-          'Desarrollo de algoritmos de visión artificial con Python y PyTorch para reconocimiento de patrones.',
-          'Prototypado de flujos basados en LLM y optimización de recursos en Microsoft Azure.',
-          'Implementación de scripts automatizados para etiquetado y validación de datos.'
+          'Desarrollo de algoritmos de visión por computador con Python y PyTorch para análisis de imágenes y reconocimiento de patrones.',
+          'Prototipado de flujos basados en LLM y despliegue de recursos en Microsoft Azure en sprints Agile.'
         ],
         logo: 'logos/hiberus.webp'
       },
@@ -312,9 +330,9 @@ export const TRANSLATIONS: Record<Language, Translation> = {
         role: 'Grado en Ingeniería Matemática en Ciencia de Datos',
         period: '2020 – 2024',
         points: [
-          'Rango Académico: #1 de la promoción. Nota media: 8.26.',
+          'Rango Académico: #1 de la promoción (Nota media: 8.26/10, impartido en inglés).',
           'Matrículas de honor en Álgebra Lineal, Diseño de Algoritmos, Visual Analytics y Gestión de Proyectos.',
-          'Foco en programación avanzada y gestión de productos de IA en la nube.'
+          'TFG (9.5/10): "Summarization of Large Text Volumes Using LLMs" — publicado y presentado en ACM KDD 2024.'
         ],
         logo: 'logos/UPF.webp',
         isEducation: true
